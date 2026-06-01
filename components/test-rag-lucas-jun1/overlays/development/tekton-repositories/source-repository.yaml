@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: test-rag-lucas-jun1-repository
+spec:
+  url: https://github.com/RajinKichannagari/test-rag-lucas-jun1
